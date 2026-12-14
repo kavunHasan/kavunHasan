@@ -57,12 +57,12 @@ Week of 07 Dec – 13 Dec 2026, 70 products tracked.
 
 #### 🔨 Recently shipped
 <!-- activity starts -->
+- **[mevzuat-rag](https://github.com/kavunHasan/mevzuat-rag)**: [CI: declare lxml, explain the unpinned project install…](https://github.com/kavunHasan/mevzuat-rag/commit/e57e6b744ace497b2faf3d5a98edbad01b443e36) · 2026-12-14
+- **[mevzuat-rag](https://github.com/kavunHasan/mevzuat-rag)**: [README: link the demo](https://github.com/kavunHasan/mevzuat-rag/commit/346b8e3c3c9334adcba82d7ffd88b4748d4f53da) · 2026-12-14
 - **[tr-electricity-forecast](https://github.com/kavunHasan/tr-electricity-forecast)**: [Proje iskeleti ve EPİAŞ veri çekme istemcisi](https://github.com/kavunHasan/tr-electricity-forecast/commit/0e103b5e06347479a592d9fcad5864694e0680bc) · 2026-12-14
 - **[kobi-veri-asistani](https://github.com/kavunHasan/kobi-veri-asistani)**: [README rewritten as a project page with screenshots; de…](https://github.com/kavunHasan/kobi-veri-asistani/commit/d80a2a4efdba87e88b46fdbfc5a3547c75a9d21e) · 2026-12-14
 - **[kobi-veri-asistani](https://github.com/kavunHasan/kobi-veri-asistani)**: [Format pipeline docstring](https://github.com/kavunHasan/kobi-veri-asistani/commit/cb63532cc12cd998d318296f21c4057aa88629df) · 2026-12-14
 - **[hal-fiyat-radar](https://github.com/kavunHasan/hal-fiyat-radar)**: [Write generated text files with LF on every OS](https://github.com/kavunHasan/hal-fiyat-radar/commit/4660e7a7f7fa11d9633c113f2aece8561abeac5c) · 2026-12-14
-- **[hal-fiyat-radar](https://github.com/kavunHasan/hal-fiyat-radar)**: [data: backfill İBB hal prices 2000-2026-12-11, first ba…](https://github.com/kavunHasan/hal-fiyat-radar/commit/b12680599c757f0ef0d5ea826ce164167c4e534d) · 2026-12-14
-- **[turkish-question-eval](https://github.com/kavunHasan/turkish-question-eval)**: [Turkish interview question eval: dataset, e5 dedup and…](https://github.com/kavunHasan/turkish-question-eval/commit/d4942b8a73401f2c9dc56457d5776e31c1ab05bc) · 2026-12-14
 <!-- activity ends -->
 
 </td>
