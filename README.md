@@ -1,23 +1,70 @@
-### Hi, I'm Hasan 👋
+### Hey, I'm Hasan 👋
 
-I build data and AI products end to end: getting the data, modelling it, **measuring whether it actually works**, and shipping something people can use.
-My background is data science. These days I mostly use LLMs as one part of a product, and I always check them against real numbers.
+I build data products and LLM systems end to end, and I care most about one question: **does it actually work?**
+I started out in data science. Now I ship the whole thing: pipeline, model, evaluation and the UI people use.
 
-#### Projects
+<samp>
+<a href="#what-im-building">projects</a> ·
+<a href="https://kavunhasan.github.io/hal-fiyat-radar/">live dashboard</a> ·
+<a href="mailto:kavunhasan@hotmail.com">email</a>
+</samp>
 
-**[hal-fiyat-radar](https://github.com/kavunHasan/hal-fiyat-radar)**: daily radar for Istanbul wholesale fruit & vegetable prices
-1M+ rows from İBB open data, cleaned into ~100 products. Anomaly detection, 1–4 week forecasts that beat the naive baseline in a backtest, and a Turkish weekly summary where every number is checked against code. Updates itself every day with GitHub Actions.
-[Live dashboard](https://kavunhasan.github.io/hal-fiyat-radar/)
+### What I'm building
 
-**[turkish-question-eval](https://github.com/kavunHasan/turkish-question-eval)**: can an LLM judge tell a good interview question from a bad one?
-577 Turkish interview questions. Near-duplicate detection with local embeddings (threshold tuned on known pairs), topic clusters, a rubric-based LLM judge and judge-vs-human agreement (weighted κ, Spearman).
-[Demo](https://kavunhasan.github.io/turkish-question-eval/)
+**LLM evaluation**
 
-**[kobi-veri-asistani](https://github.com/kavunHasan/kobi-veri-asistani)**: ask a small business's data a question in Turkish
-Text-to-SQL with a read-only guard and a 50-question execution-accuracy eval. Answers never contain a number the query didn't return. Demand forecasting and stock-out alerts on a synthetic agricultural dealer.
-[Demo](https://kavunhasan.github.io/kobi-veri-asistani/)
+- **[turkish-question-eval](https://github.com/kavunHasan/turkish-question-eval)**: can an LLM judge tell a good interview question from a bad one? 577 Turkish questions, embedding-based near-duplicate detection, a rubric judge, and judge-vs-human agreement (weighted κ). · [demo](https://kavunhasan.github.io/turkish-question-eval/)
+- **[kobi-veri-asistani](https://github.com/kavunHasan/kobi-veri-asistani)**: ask a small business's database questions in Turkish. Read-only text-to-SQL, a 50-question execution-accuracy eval, and answers that never contain a number the query didn't return. · [demo](https://kavunhasan.github.io/kobi-veri-asistani/)
 
-**[turset-tarim-erplike](https://github.com/kavunHasan/turset-tarim-erplike)**: stock, sales and profit tracking that replaced a real fertilizer dealer's Excel sheets. Phone-friendly, runs on Supabase.
+**Data products**
 
-#### Contact
-kavunhasan@hotmail.com
+- **[hal-fiyat-radar](https://github.com/kavunHasan/hal-fiyat-radar)**: Istanbul wholesale produce prices, every day. 1M+ rows of open data, anomaly detection, forecasts backtested against the naive baseline, and weekly summaries whose numbers are checked against the code. · [dashboard](https://kavunhasan.github.io/hal-fiyat-radar/)
+
+**Shipped for a real business**
+
+- **[turset-tarim-erplike](https://github.com/kavunHasan/turset-tarim-erplike)**: replaced a fertilizer dealer's Excel sheets with a phone-friendly stock, sales and profit tracker on Supabase.
+
+<details>
+<summary><b>Earlier work</b></summary>
+<br>
+
+- **[VolumeSetterWHand](https://github.com/kavunHasan/VolumeSetterWHand)**: control system volume with hand gestures (OpenCV + MediaPipe)
+- **[iris-flower-EDA-CLS](https://github.com/kavunHasan/iris-flower-EDA-CLS)**: EDA and classification, where it all started
+
+</details>
+
+<table><tr>
+<td valign="top" width="50%">
+
+#### 🥕 This week at the Istanbul hal
+<!-- hal starts -->
+Week of 07 Dec – 13 Dec 2026, 70 products tracked.
+
+| | Product | Price | Week |
+|---|---|---:|---:|
+| 🔺 | Havuç | 33,00 TL/kg | +%87,2 |
+| 🔺 | Semizotu | 54,60 TL/kg | +%52,2 |
+| 🔺 | Lahana (Kara) | 48,50 TL/kg | +%46,4 |
+| 🔻 | Çilek | 338,20 TL/kg | −%20,3 |
+| 🔻 | Erik | 39,75 TL/kg | −%4,5 |
+
+[Full dashboard →](https://kavunhasan.github.io/hal-fiyat-radar/)
+<!-- hal ends -->
+
+</td>
+<td valign="top" width="50%">
+
+#### 🔨 Recently shipped
+<!-- activity starts -->
+- **[kobi-veri-asistani](https://github.com/kavunHasan/kobi-veri-asistani)**: [README rewritten as a project page with screenshots; de…](https://github.com/kavunHasan/kobi-veri-asistani/commit/d80a2a4efdba87e88b46fdbfc5a3547c75a9d21e) · 2026-12-14
+- **[kobi-veri-asistani](https://github.com/kavunHasan/kobi-veri-asistani)**: [Format pipeline docstring](https://github.com/kavunHasan/kobi-veri-asistani/commit/cb63532cc12cd998d318296f21c4057aa88629df) · 2026-12-14
+- **[hal-fiyat-radar](https://github.com/kavunHasan/hal-fiyat-radar)**: [Write generated text files with LF on every OS](https://github.com/kavunHasan/hal-fiyat-radar/commit/4660e7a7f7fa11d9633c113f2aece8561abeac5c) · 2026-12-14
+- **[hal-fiyat-radar](https://github.com/kavunHasan/hal-fiyat-radar)**: [data: backfill İBB hal prices 2000-2026-12-11, first ba…](https://github.com/kavunHasan/hal-fiyat-radar/commit/b12680599c757f0ef0d5ea826ce164167c4e534d) · 2026-12-14
+- **[turkish-question-eval](https://github.com/kavunHasan/turkish-question-eval)**: [Turkish interview question eval: dataset, e5 dedup and…](https://github.com/kavunHasan/turkish-question-eval/commit/d4942b8a73401f2c9dc56457d5776e31c1ab05bc) · 2026-12-14
+- **[turset-tarim-erplike](https://github.com/kavunHasan/turset-tarim-erplike)**: [Yeni bilgisayar için tek komutluk kurulum betiği](https://github.com/kavunHasan/turset-tarim-erplike/commit/ee6d054771bc79e0403e68992422cf367cf6edd1) · 2026-12-08
+<!-- activity ends -->
+
+</td>
+</tr></table>
+
+<sub>This README rebuilds itself every day with GitHub Actions: the price table comes from <a href="https://github.com/kavunHasan/hal-fiyat-radar">hal-fiyat-radar</a>'s live data, the activity list from my public repos. <a href="build_readme.py">How it works</a>.</sub>
