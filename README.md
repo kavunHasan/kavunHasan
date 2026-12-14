@@ -1,4 +1,4 @@
-### Hey, I'm Hasan 👋
+### Hey, I'm Hasan 
 
 I build data products and LLM systems end to end, and I care most about one question: **does it actually work?**
 I started out in data science. Now I ship the whole thing: pipeline, model, evaluation and the UI people use.
