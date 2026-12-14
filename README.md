@@ -19,10 +19,5 @@ Text-to-SQL with a read-only guard and a 50-question execution-accuracy eval. An
 
 **[turset-tarim-erplike](https://github.com/kavunHasan/turset-tarim-erplike)**: stock, sales and profit tracking that replaced a real fertilizer dealer's Excel sheets. Phone-friendly, runs on Supabase.
 
-#### How I work
-- An LLM's output only counts once it has been measured against something: a baseline, a human label or a backtest.
-- I report limitations next to the results.
-- I prefer free, boring infrastructure (static sites, GitHub Actions) until there's a reason not to.
-
 #### Contact
 kavunhasan@hotmail.com
