@@ -1,25 +1,28 @@
-<h1 align="center">Hi 👋, I'm Hasan Kavun</h1>
-<h3 align="center">A passionate Data Scientist from Turkey</h3>
+### Hi, I'm Hasan 👋
 
+I build data and AI products end to end: getting the data, modelling it, **measuring whether it actually works**, and shipping something people can use.
+My background is data science. These days I mostly use LLMs as one part of a product, and I always check them against real numbers.
 
+#### Projects
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kavunhasan" alt="kavunhasan" /></a> </p>
+**[hal-fiyat-radar](https://github.com/kavunHasan/hal-fiyat-radar)**: daily radar for Istanbul wholesale fruit & vegetable prices
+1M+ rows from İBB open data, cleaned into ~100 products. Anomaly detection, 1–4 week forecasts that beat the naive baseline in a backtest, and a Turkish weekly summary where every number is checked against code. Updates itself every day with GitHub Actions.
+[Live dashboard](https://kavunhasan.github.io/hal-fiyat-radar/)
 
-- 🌱 I’m currently learning **Tensorflow**
+**[turkish-question-eval](https://github.com/kavunHasan/turkish-question-eval)**: can an LLM judge tell a good interview question from a bad one?
+577 Turkish interview questions. Near-duplicate detection with local embeddings (threshold tuned on known pairs), topic clusters, a rubric-based LLM judge and judge-vs-human agreement (weighted κ, Spearman).
+[Demo](https://kavunhasan.github.io/turkish-question-eval/)
 
-- 💬 Ask me about **Pandas, Numpy**
+**[kobi-veri-asistani](https://github.com/kavunHasan/kobi-veri-asistani)**: ask a small business's data a question in Turkish
+Text-to-SQL with a read-only guard and a 50-question execution-accuracy eval. Answers never contain a number the query didn't return. Demand forecasting and stock-out alerts on a synthetic agricultural dealer.
+[Demo](https://kavunhasan.github.io/kobi-veri-asistani/)
 
-- 📫 How to reach me **kavunhasan@hotmail.com**
+**[turset-tarim-erplike](https://github.com/kavunHasan/turset-tarim-erplike)**: stock, sales and profit tracking that replaced a real fertilizer dealer's Excel sheets. Phone-friendly, runs on Supabase.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+#### How I work
+- An LLM's output only counts once it has been measured against something: a baseline, a human label or a backtest.
+- I report limitations next to the results.
+- I prefer free, boring infrastructure (static sites, GitHub Actions) until there's a reason not to.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kavunhasan&show_icons=true&locale=en&layout=compact" alt="kavunhasan" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kavunhasan&show_icons=true&locale=en" alt="kavunhasan" /></p>
-
-
+#### Contact
+kavunhasan@hotmail.com
