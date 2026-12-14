@@ -6,6 +6,7 @@ I started out in data science. Now I ship the whole thing: pipeline, model, eval
 <samp>
 <a href="#what-im-building">projects</a> ·
 <a href="https://kavunhasan.github.io/hal-fiyat-radar/">live dashboard</a> ·
+<a href="https://www.linkedin.com/in/kavunhasan/">linkedin</a> ·
 <a href="mailto:kavunhasan@hotmail.com">email</a>
 </samp>
 
