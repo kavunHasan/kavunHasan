@@ -11,8 +11,9 @@ I started out in data science. Now I ship the whole thing: pipeline, model, eval
 
 ### What I'm building
 
-**LLM evaluation**
+**LLM systems & evaluation**
 
+- **[mevzuat-rag](https://github.com/kavunHasan/mevzuat-rag)**: ask Turkish legislation a question, get an answer where every sentence cites its article. Hybrid BM25 + dense search in Qdrant with cross-encoder reranking (Recall@5 97%), a tool-using agent that follows cross-references, a citation verifier, fine-tuned embeddings, FastAPI + Docker, and a CI gate on retrieval quality. · [demo](https://kavunhasan.github.io/mevzuat-rag/)
 - **[turkish-question-eval](https://github.com/kavunHasan/turkish-question-eval)**: can an LLM judge tell a good interview question from a bad one? 577 Turkish questions, embedding-based near-duplicate detection, a rubric judge, and judge-vs-human agreement (weighted κ). · [demo](https://kavunhasan.github.io/turkish-question-eval/)
 - **[kobi-veri-asistani](https://github.com/kavunHasan/kobi-veri-asistani)**: ask a small business's database questions in Turkish. Read-only text-to-SQL, a 50-question execution-accuracy eval, and answers that never contain a number the query didn't return. · [demo](https://kavunhasan.github.io/kobi-veri-asistani/)
 
