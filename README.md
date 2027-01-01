@@ -58,12 +58,12 @@ Week of 07 Dec – 13 Dec 2026, 70 products tracked.
 
 #### 🔨 Recently shipped
 <!-- activity starts -->
+- **[ajan-ofisi](https://github.com/kavunHasan/ajan-ofisi)**: [Altı yeni senaryo ve senaryo menüsü eklendi](https://github.com/kavunHasan/ajan-ofisi/commit/0a42374dead2eb88b8872bf3cf0ca59720f8e7e3) · 2027-01-01
+- **[ajan-ofisi](https://github.com/kavunHasan/ajan-ofisi)**: [İlk izometrik ofis tasarımına dönüldü](https://github.com/kavunHasan/ajan-ofisi/commit/99655a56e07e1cdbf1a8b99f0e948fed606bcf6d) · 2027-01-01
 - **[fazla-yemek](https://github.com/kavunHasan/fazla-yemek)**: [Çevrimdışı kopya yüklenemezse sessizce devam et](https://github.com/kavunHasan/fazla-yemek/commit/f51bac2d94d7b15803b43e676ac712d8fda7f33a) · 2026-12-25
 - **[fazla-yemek](https://github.com/kavunHasan/fazla-yemek)**: [Dört rollü sürüm: harita, gönüllü ve dernek akışı, düşe…](https://github.com/kavunHasan/fazla-yemek/commit/28d07c6a1d7891c7b58d3b90d260c2f6971d8139) · 2026-12-25
 - **[kavunhasan.github.io](https://github.com/kavunHasan/kavunhasan.github.io)**: [Jekyll'i kapat: _scenes klasörü yayınlansın](https://github.com/kavunHasan/kavunhasan.github.io/commit/079e99adad6769012a46adaa79c853a96f8bbc70) · 2026-12-14
 - **[kavunhasan.github.io](https://github.com/kavunHasan/kavunhasan.github.io)**: [Portfolyo sitesi: projeler, ölçülen sonuçlar ve kaydırm…](https://github.com/kavunHasan/kavunhasan.github.io/commit/a1ec5b57e7af61a7182dfae3c098ea7bcb040c54) · 2026-12-14
-- **[mevzuat-rag](https://github.com/kavunHasan/mevzuat-rag)**: [CI: declare lxml, explain the unpinned project install…](https://github.com/kavunHasan/mevzuat-rag/commit/319ed78b542f6345b9d66086e1cc1c2333dd129a) · 2026-12-14
-- **[mevzuat-rag](https://github.com/kavunHasan/mevzuat-rag)**: [README: link the demo](https://github.com/kavunHasan/mevzuat-rag/commit/f042246a30a6450c4dbc1063edd48cca8fd392f9) · 2026-12-14
 <!-- activity ends -->
 
 </td>
